@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="WaveFramework" verbose="1" thread-count="1">
+
+    <test name="SmokeTest">
+        <classes>
+            <class name="com.valorx.framework.tests.SmokeTest"/>
+        </classes>
+    </test>
+
+    <test name="GridWizardTest">
+        <classes>
+            <class name="com.valorx.framework.tests.GridWizardTest"/>
+        </classes>
+    </test>
+
+</suite>

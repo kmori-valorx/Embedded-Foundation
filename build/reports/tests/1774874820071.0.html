@@ -1,0 +1,359 @@
+<html xmlns="http://www.w3.org/1999/xhtml" style="visibility: visible;" lang="en-in" xml:lang="en-in"><head><meta name="viewport" content="initial-scale=1.0"><meta name="description" content="Salesforce Customer Secure Login Page. Login to your Salesforce Customer Account."><title>Login | Salesforce</title><meta name="format-detection" content="telephone=no"><link rel="stylesheet" type="text/css" href="/css/sfdc_210.css?v=7"><style type="text/css">html{visibility: hidden;}a{color:#0070d2;}body{background-color:#F4F6F9;}#content,.container{background-color:#ffffff;}#header{color:#16325c;}body{display: table; width:100%;}#content{margin-bottom:24px;}#wrap{height:100%;}</style><style type="text/css"> html { visibility: hidden; } </style><script type="text/javascript">if (self == top) {document.documentElement.style.visibility = 'visible';} else {document.write = ''; top.location = self.location; setTimeout(function(){document.body.innerHTML='';}, 1);window.self.onload=function(evt){document.body.innerHTML='';};}</script><script>var SFDCSessionVars={"server":"https:\/\/test.salesforce.com\/login\/sessionserver212.html","im":true,"ah":"active","save":"Save","saveOne":"Save 1 Change","sum":"#p# Saved Usernames","iaac":false,"hac":"Choose a Username","suo":"1 Saved Username","title":" | Salesforce","pwplbl":"Passwordless Login via Passkeys","saveMany":"Save #p# Changes","lpt":"Login","lllbl":"Lightning Login","host":"test.salesforce.com","le":true,"heu":"Edit Username List","ic":false,"lh":false,"ur":"https:\/\/valorx--embauto.sandbox.my.salesforce.com","hidp":"Log In Using","ih":"inactive","dc":"Username removed. Click Save to Commit Changes."};</script><script src="/jslibrary/SfdcSessionBase208.js"></script><script src="/jslibrary/LoginHint208.js"></script><script>LoginHint.hideLoginForm();</script><link rel="canonical" href="https://valorx--embauto.sandbox.my.salesforce.com?locale=in"><style>/* You can add global styles to this file, and also import other style files */
+#valorx {
+  z-index: 1000;
+  display: block;
+  position: fixed;
+  top: 50%;
+  right: -3px;
+  cursor: pointer;
+  width: 30px;
+  height: 48px;
+  /* Text/Dark Violet */
+  background: #3d344e;
+  border-radius: 9px 0px 0px 9px;
+}
+#valorx:not(.valorx-active) .valorx-btn:hover:after {
+  content: "Open Valorx Wave";
+  background: #3d344e;
+  color: #fff;
+  position: absolute;
+  top: -65%;
+  right: 2px;
+  white-space: nowrap;
+  height: 30px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* #valorx:not(.valorx-active):hover .valorx-btn {
+  width: 40px;
+} */
+
+/*#valorx:not(.valorx-active):hover .valorx-btn #dragDiv {
+    display: block;
+    cursor: grab;
+}*/
+
+#valorx .valorx-popup {
+  box-sizing: border-box;
+  height: 86vh;
+  width: 34rem;
+  position: absolute;
+  background-color: #fff;
+  right: 5px;
+  border-radius: 12px;
+  z-index: 1;
+  box-shadow: 0px 0px 6px 3px rgb(0 0 0 / 16%);
+  display: none;
+  top: 40px;
+  border: 0;
+}
+
+#valorx .valorx-btn {
+  box-sizing: border-box;
+  width: 30px;
+  height: 48px;
+  border-width: 0;
+  border-style: solid;
+  border-right-style: none;
+  border-color: #fff;
+  margin: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  background: #6a33b9;
+  border-radius: 9px 0px 0px 9px;
+}
+
+#valorx .valorx-btn #imgDiv {
+  height: 16px;
+  width: 20px;
+  box-sizing: border-box;
+  background-size: cover;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx .valorx-btn #dragDiv {
+  height: 14px;
+  width: 14px;
+  display: none;
+  margin-left: 7px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx.valorx-active .valorx-popup {
+  display: block;
+}
+
+#valorx.valorx-active {
+  right: 0px;
+  background: none;
+  top: 90px;
+}
+
+#valorx.valorx-active .valorx-btn {
+  display: none;
+}
+
+#valorx.valorx-active .valorx-btn #dragDiv {
+  display: none;
+}
+
+@media only screen and (max-height: 700px) {
+  #valorx {
+    top: 40px !important;
+  }
+}
+@media only screen and (min-height: 990px) {
+  #valorx .valorx-popup {
+    height: 52.4rem;
+  }
+}
+</style><style>/* You can add global styles to this file, and also import other style files */
+#valorx {
+  z-index: 1000;
+  display: block;
+  position: fixed;
+  top: 50%;
+  right: -3px;
+  cursor: pointer;
+  width: 30px;
+  height: 48px;
+  /* Text/Dark Violet */
+  background: #3d344e;
+  border-radius: 9px 0px 0px 9px;
+}
+#valorx:not(.valorx-active) .valorx-btn:hover:after {
+  content: "Open Valorx Wave";
+  background: #3d344e;
+  color: #fff;
+  position: absolute;
+  top: -65%;
+  right: 2px;
+  white-space: nowrap;
+  height: 30px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* #valorx:not(.valorx-active):hover .valorx-btn {
+  width: 40px;
+} */
+
+/*#valorx:not(.valorx-active):hover .valorx-btn #dragDiv {
+    display: block;
+    cursor: grab;
+}*/
+
+#valorx .valorx-popup {
+  box-sizing: border-box;
+  height: 86vh;
+  width: 34rem;
+  position: absolute;
+  background-color: #fff;
+  right: 5px;
+  border-radius: 12px;
+  z-index: 1;
+  box-shadow: 0px 0px 6px 3px rgb(0 0 0 / 16%);
+  display: none;
+  top: 40px;
+  border: 0;
+}
+
+#valorx .valorx-btn {
+  box-sizing: border-box;
+  width: 30px;
+  height: 48px;
+  border-width: 0;
+  border-style: solid;
+  border-right-style: none;
+  border-color: #fff;
+  margin: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  background: #6a33b9;
+  border-radius: 9px 0px 0px 9px;
+}
+
+#valorx .valorx-btn #imgDiv {
+  height: 16px;
+  width: 20px;
+  box-sizing: border-box;
+  background-size: cover;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx .valorx-btn #dragDiv {
+  height: 14px;
+  width: 14px;
+  display: none;
+  margin-left: 7px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx.valorx-active .valorx-popup {
+  display: block;
+}
+
+#valorx.valorx-active {
+  right: 0px;
+  background: none;
+  top: 90px;
+}
+
+#valorx.valorx-active .valorx-btn {
+  display: none;
+}
+
+#valorx.valorx-active .valorx-btn #dragDiv {
+  display: none;
+}
+
+@media only screen and (max-height: 700px) {
+  #valorx {
+    top: 40px !important;
+  }
+}
+@media only screen and (min-height: 990px) {
+  #valorx .valorx-popup {
+    height: 52.4rem;
+  }
+}
+</style><style>/* You can add global styles to this file, and also import other style files */
+#valorx {
+  z-index: 1000;
+  display: block;
+  position: fixed;
+  top: 50%;
+  right: -3px;
+  cursor: pointer;
+  width: 30px;
+  height: 48px;
+  /* Text/Dark Violet */
+  background: #3d344e;
+  border-radius: 9px 0px 0px 9px;
+}
+#valorx:not(.valorx-active) .valorx-btn:hover:after {
+  content: "Open Valorx Wave";
+  background: #3d344e;
+  color: #fff;
+  position: absolute;
+  top: -65%;
+  right: 2px;
+  white-space: nowrap;
+  height: 30px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* #valorx:not(.valorx-active):hover .valorx-btn {
+  width: 40px;
+} */
+
+/*#valorx:not(.valorx-active):hover .valorx-btn #dragDiv {
+    display: block;
+    cursor: grab;
+}*/
+
+#valorx .valorx-popup {
+  box-sizing: border-box;
+  height: 86vh;
+  width: 34rem;
+  position: absolute;
+  background-color: #fff;
+  right: 5px;
+  border-radius: 12px;
+  z-index: 1;
+  box-shadow: 0px 0px 6px 3px rgb(0 0 0 / 16%);
+  display: none;
+  top: 40px;
+  border: 0;
+}
+
+#valorx .valorx-btn {
+  box-sizing: border-box;
+  width: 30px;
+  height: 48px;
+  border-width: 0;
+  border-style: solid;
+  border-right-style: none;
+  border-color: #fff;
+  margin: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  background: #6a33b9;
+  border-radius: 9px 0px 0px 9px;
+}
+
+#valorx .valorx-btn #imgDiv {
+  height: 16px;
+  width: 20px;
+  box-sizing: border-box;
+  background-size: cover;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx .valorx-btn #dragDiv {
+  height: 14px;
+  width: 14px;
+  display: none;
+  margin-left: 7px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3c?xml%20version=%271.0%27%20encoding=%27utf-8%27?%3e%3c%21--%20Generator:%20Adobe%20Illustrator%2028.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200%29%20--%3e%3csvg%20version=%271.1%27%20id=%27Layer_1%27%20xmlns=%27http://www.w3.org/2000/svg%27%20xmlns:xlink=%27http://www.w3.org/1999/xlink%27%20x=%270px%27%20y=%270px%27%20viewBox=%270%200%201080%201080%27%20style=%27enable-background:new%200%200%201080%201080;%27%20xml:space=%27preserve%27%3e%3cstyle%20type=%27text/css%27%3e%20.st0%7bfill-rule:evenodd;clip-rule:evenodd;fill:%23FFFFFF;%7d%20%3c/style%3e%3cg%3e%3cpath%20class=%27st0%27%20d=%27M89,171.4h231.3l195,326.8H281.9L89,171.4z%20M991,171.4H759.7L555.9,513v395.5L991,171.4z%27/%3e%3c/g%3e%3c/svg%3e");
+}
+
+#valorx.valorx-active .valorx-popup {
+  display: block;
+}
+
+#valorx.valorx-active {
+  right: 0px;
+  background: none;
+  top: 90px;
+}
+
+#valorx.valorx-active .valorx-btn {
+  display: none;
+}
+
+#valorx.valorx-active .valorx-btn #dragDiv {
+  display: none;
+}
+
+@media only screen and (max-height: 700px) {
+  #valorx {
+    top: 40px !important;
+  }
+}
+@media only screen and (min-height: 990px) {
+  #valorx .valorx-popup {
+    height: 52.4rem;
+  }
+}
+</style></head><body onload="lazyload();"><div id="left" class="pr"><div id="wrap"><div id="main"><div id="wrapper"><div id="logo_wrapper" class="standard_logo_wrapper mb24"><div style="height: 100%; display: table-cell; vertical-align: bottom;"><img aria-hidden="true" id="logo" class="standard_logo" src="/img/logo214.svg" alt="Salesforce login" border="0" name="logo">                    <span class="zen-assistiveText">Salesforce login</span></div></div><h2 id="header" class="mb12" style="display: none;"></h2><div id="content" style="display: block;"><div id="chooser" style="display: none"><div class="loginError" id="chooser_error" style="display: block;"></div><div><span id="chooser_label" class="label">1 Saved Username</span><a href="javascript:void(0);" id="edit" class="fr small" onclick="LoginHint.showEdit();">Edit List</a></div><div class="scrollable mt8"><ul id="idlist"><li id="hint_00DRK00000NxF7W0054T000001REPb"><a href="#" onclick="return false;"><img alt="" title="mkotadiya@valorx.com.embauto" src="https://valorx--embauto.sandbox.my.salesforce.com/img/userprofile/default_profile_45_v2.png" class="thumbnail"><img class="activity" src="/img/greydot.png" alt="inactive"><span>mkotadiya@valorx.com.embauto</span></a></li></ul></div></div><div id="manager" style="display: none"><div class="nonscrollable mt8"><ul id="editlist" class="mb24" aria-live="polite" aria-relevant="additions removals"></ul></div><div class="mt16"><button class="button primary fiftyfifty right" id="hint_save_edit" name="Save" onclick="LoginHint.saveHintEdit();">Save</button><button class="button secondary fiftyfifty" id="hint_back_edit" name="Cancel" onclick="LoginHint.showChooser();">Cancel</button></div></div><div id="theloginform" style="display: block;"><form name="login" method="post" id="login_form" onsubmit="handleLogin(); return false;" action="https://valorx--embauto.sandbox.my.salesforce.com/" target="_top" novalidate="novalidate"><input type="hidden" id="pqs" name="pqs" value="?startURL=%2Fvisualforce%2Fsession%3Furl%3Dhttps%253A%252F%252Fvalorx--embauto.sandbox.lightning.force.com%252Flightning%252Fn%252Fvalorxwave__Dashboard&amp;ec=302"><fieldset style="display:none">
+
+<input type="hidden" name="un" id="un_hfid" value="">
+
+ <input type="hidden" name="width" value="">
+ <input type="hidden" name="height" value="">
+ <input type="hidden" name="hasRememberUn" value="true">
+ <input type="hidden" id="login_startUrl" name="startURL" value="/visualforce/session?url=https%3A%2F%2Fvalorx--embauto.sandbox.lightning.force.com%2Flightning%2Fn%2Fvalorxwave__Dashboard">
+ <input type="hidden" name="loginURL" value="">
+ <input type="hidden" name="loginType" value="">
+ <input type="hidden" name="useSecure" value="true">
+ <input type="hidden" name="local" value="">
+ <input type="hidden" name="lt" value="standard">
+ <input type="hidden" name="qs" value="">
+ <input type="hidden" name="locale" value="in">
+ <input type="hidden" name="oauth_token" value="">
+ <input type="hidden" name="oauth_callback" value="">
+ <input type="hidden" name="login" value="">
+ <input type="hidden" name="serverid" value="">
+ <input type="hidden" name="display" value="page"></fieldset>
+<div class="loginError" id="error" aria-live="polite" aria-atomic="true" style="display: block;">To access this page, you have to log in to Salesforce.</div><h1 style="margin: 0 0 16px 0; padding: 0; font-size: .875rem; font-weight: bold; font-family: SFS, Arial, sans-serif; color: #03234D; text-align: center;">Salesforce login</h1><div id="usernamegroup" class="inputgroup"><label for="username" class="label usernamelabel">Username</label><a id="hint_back_chooser" href="#" onclick="LoginHint.showChooser(); return false;" class="fr small">1 Saved Username</a><div id="username_container"><div id="idcard-container" class="mt8 mb16" style="display: none"><div id="idcard"><img id="idcard-avatar" class="avatar" alt=""><a href="javascript:void(0);" id="clear_link" class="clearlink" onclick="LoginHint.clearExistingIdentity();"><img alt="Log In with a Different Username" class="clearicon" src="/img/clear.png"></a><span id="idcard-identity"></span></div></div><input class="input r4 wide mb16 mt8 username" type="email" value="kunjmori18@gmail.com.auto" name="username" id="username" aria-describedby="error" style="display: block;"><input type="hidden" name="ExtraLog" value="%5B%7B%22width%22:3072%7D,%7B%22height%22:1728%7D,%7B%22language%22:%22en-US%22%7D,%7B%22offset%22:-5.5%7D,%7B%22scripts%22:%5B%7B%22size%22:249,%22summary%22:%22if%20(self%20==%20top)%20%7Bdocument.documentElement.style.v%22%7D,%7B%22size%22:626,%22summary%22:%22var%20SFDCSessionVars=%7B%5C%22server%5C%22:%5C%22https:%5C%5C/%5C%5C/test.sale%22%7D,%7B%22url%22:%22https://valorx--embauto.sandbox.my.salesforce.com/jslibrary/SfdcSessionBase208.js%22%7D,%7B%22url%22:%22https://valorx--embauto.sandbox.my.salesforce.com/jslibrary/LoginHint208.js%22%7D,%7B%22size%22:26,%22summary%22:%22LoginHint.hideLoginForm();%22%7D,%7B%22size%22:36,%22summary%22:%22LoginHint.getSavedIdentities(false);%22%7D,%7B%22url%22:%22https://valorx--embauto.sandbox.my.salesforce.com/jslibrary/baselogin4.js%22%7D,%7B%22url%22:%22https://valorx--embauto.sandbox.my.salesforce.com/jslibrary/LoginMarketingSurveyResponse.js%22%7D,%7B%22size%22:454,%22summary%22:%22function%20handleLogin()%7Bdocument.login.un.value=doc%22%7D%5D%7D,%7B%22scriptCount%22:9%7D,%7B%22iframes%22:%5B%22https://c.salesforce.com/login-messages/in/promos.html%22,%22https://test.salesforce.com/login/sessionserver212.html%22%5D%7D,%7B%22iframeCount%22:2%7D,%7B%22referrer%22:%22https://valorx--embauto.sandbox.my.salesforce.com/visualforce/session?url=https%253A%252F%252Fvalorx--embauto.sandbox.lightning.force.com%252Flightning%252Fn%252Fvalorxwave__Dashboard%22%7D%5D"></div></div><label for="password" class="label">Password</label><input class="input r4 wide mb16 mt8 password" type="password" id="password" name="pw" aria-describedby="error" onkeypress="checkCaps(event)" autocomplete="off"><div id="pwcaps" class="mb16" style="display:none"><img id="pwcapsicon" alt="Caps Lock is on." width="12" src="/img/icon/capslock_blue.png"> Caps Lock is on.</div><input class="button r4 wide primary" type="submit" id="Login" name="Login" value="Log In to Sandbox"><div class="w0 pr ln3 p16 remember"><input type="checkbox" class="r4 fl mr8" style="" id="rememberUn" name="rememberUn" checked="checked"><label for="rememberUn" class="fl pr db tn3">Remember me</label><br></div></form><div class="w0 links bt pt16 mb20"><a id="forgot_password_link" class="fl small" href="/secur/forgotpassword.jsp?locale=in&amp;lqs=startURL%3D%252Fvisualforce%252Fsession%253Furl%253Dhttps%25253A%25252F%25252Fvalorx--embauto.sandbox.lightning.force.com%25252Flightning%25252Fn%25252Fvalorxwave__Dashboard%26ec%3D302">Forgot Your Password?</a></div></div><div id="mydomainContainer" style="display:none;"><p class="mb16">To go to your company's login page, enter the custom domain name.</p><form onsubmit="DomainSwitcher.handleMyDomain();return false;"><div hidden="" class="mb16 error" id="domain_error" role="alert" tabindex="0">Enter a custom domain name that contains only alphanumeric characters, periods, and hyphens.</div><label for="mydomain" class="label">Custom Domain</label><input type="text" class="input wide focus mt8 mb16" name="mydomain" id="mydomain" onkeyup="DomainSwitcher.updateMyDomain(this, event);"><div id="mydomain_preview" class="mb16 wordwrap">https://<em>domain</em>.my.salesforce.com</div></form><input type="hidden" id="mydomain_suffix" value=".my.salesforce.com"><input type="hidden" id="community_suffix" value=".usa432s.sfdc-lywfpd.force.com"><input type="hidden" id="suffix0" value=".my.salesforce.com"><input type="hidden" id="suffix1" value=".my.salesforce.com"><input type="hidden" id="suffix2" value=".sandbox.my.salesforce.com"><input type="hidden" id="suffix3" value=".scratch.my.salesforce.com"><input type="hidden" id="suffix4" value=".trailblaze.my.salesforce.com"><input type="hidden" id="suffix5" value=".develop.my.salesforce.com"><input type="hidden" id="suffix6" value=".sfdctest.my.salesforce.com"><input type="hidden" id="suffix7" value=".force.com"><input type="hidden" id="suffix8" value=".my.site.com"><input type="hidden" id="suffix9" value=".my.salesforce-sites.com"><input type="hidden" id="suffix10" value=".sandbox.my.site.com"><input type="hidden" id="suffix11" value=".sandbox.my.salesforce-sites.com"><button class="button secondary fiftyfifty" id="hint_back_domain" onclick="DomainSwitcher.dismissCustomDomain('Login',' | Salesforce');">Back</button><button class="button primary fiftyfifty right" id="mydomainContinue" name="Continue" onclick="DomainSwitcher.handleMyDomain();">Continue</button></div></div><div class="tc" id="use_new_identity_div" style="display:none;"><a id="use_new_identity" href="javascript:void(0);" onclick="LoginHint.useNewIdentity();">Log In with a Different Username</a></div></div></div></div><div id="footer">© 2026 Salesforce, Inc. All rights reserved.</div></div><div id="right"><iframe frameborder="0" src="https://c.salesforce.com/login-messages/in/promos.html" id="marketing" name="marketing" scrolling="no" title="Marketing" tabindex="0" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts"></iframe></div><div aria-live="polite" aria-atomic="true" class="zen-assistiveText" style="width:0px;height:0px;" id="assistive-announce">Login</div><script>LoginHint.getSavedIdentities(false);</script><iframe title="sessionserver" aria-hidden="true" src="https://test.salesforce.com/login/sessionserver212.html" style="position: absolute; top: -999px; left: -999px;"></iframe><script src="/jslibrary/baselogin4.js"></script><script src="/jslibrary/LoginMarketingSurveyResponse.js"></script><script>function handleLogin(){document.login.un.value=document.login.username.value;document.login.width.value=screen.width;document.login.height.value=screen.height;document.getElementById("Login").disabled=true;document.getElementById("login_form").submit();}function lazyload(){document.getElementById("pwcapsicon").src="/img/icon/capslock_blue.png";document.getElementById("marketing").src="https://c.salesforce.com/login-messages/in/promos.html";}loader();</script>
+
+</body></html>

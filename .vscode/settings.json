@@ -1,0 +1,12 @@
+{
+    "java.test.config": {
+        "workingDirectory": "${workspaceFolder}",
+        "vmArgs": []
+    },
+    "java.test.defaultConfig": "testng",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.compile.nullAnalysis.mode": "automatic"
+}
